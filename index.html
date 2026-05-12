@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Tavyon Foster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">IT</span>
+      <div>
+        <p>Information Technology Major</p>
+        <strong>Tavyon Foster</strong>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+      <a class="button button-outline" id="github-link" href="https://github.com/TavyonFoster11" target="_blank" rel="noreferrer">GitHub</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Modern web experiences, polished code, bright ideas.</p>
+        <h1>Hi, Im <span>Tavyon Foster</span>,<br />an Information Technology Major concentrating in Network Engineering.</h1>
+        <p class="hero-text">I build polished IT and network engineering portfolios across separate pages for about, projects, resume, and contact—designed with a rich green accent and modern motion.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="projects.html">View Projects</a>
+          <a class="button button-secondary" href="resume.html">Upload Resume</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="card-glow"></div>
+        <div class="card-content">
+          <span class="status-chip">Information Technology Major</span>
+          <h2>Featured Projects</h2>
+          <p>Hands-on work in software engineering, app design, and backend systems—all presented with a modern polished edge.</p>
+          <ul class="hero-list">
+            <li>AI Study Planner</li>
+            <li>Responsive Web App</li>
+            <li>Data Visualization Dashboard</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-intro">
+        <p class="eyebrow">About Me</p>
+        <h2>Who I am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a driven Information Technology major concentrating in Network Engineering, with internship experience as a Network Engineering Intern and IT Help Desk Intern. My work blends technical rigor with elegant presentation, and I enjoy solving real infrastructure and user-facing problems.</p>
+          <p>I focus on building modern websites, thoughtful project showcases, and resume-ready portfolio pieces that stand out to recruiters and teams.</p>
+          <div class="stats-grid">
+            <div>
+              <strong>3+</strong>
+              <span>Major Projects</span>
+            </div>
+            <div>
+              <strong>2</strong>
+              <span>Internships</span>
+            </div>
+            <div>
+              <strong>4</strong>
+              <span>Organizations</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-card">
+          <h3>Skills</h3>
+          <div class="skill-pill">JavaScript</div>
+          <div class="skill-pill">Troubleshooting</div>
+          <div class="skill-pill">Switch Installations</div>
+          <div class="skill-pill">DHCP</div>
+          <div class="skill-pill">Access Points</div>
+          <div class="skill-pill">DNS</div>
+          <div class="skill-pill">TCP/IP</div>
+          <div class="skill-pill">Network Engineering</div>
+          <div class="skill-pill">IT Help Desk</div>
+          <div class="skill-pill">System Support</div>
+          <h3>Organizations</h3>
+          <div class="skill-pill">Kappa Alpha Psi fraternity inc</div>
+          <div class="skill-pill">Campus Ambassador</div>
+          <div class="skill-pill">RAMMs Project Men</div>
+          <div class="skill-pill">Rams Hope</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-intro">
+        <p class="eyebrow">Major Projects</p>
+        <h2>Projects with a pop</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-1">
+          <div class="project-tag">Capstone</div>
+          <h3>AI Study Planner</h3>
+          <p>A responsive study planner that uses intelligent scheduling and visual progress tracking for students.</p>
+          <div class="project-meta">
+            <span>React</span>
+            <span>Node.js</span>
+          </div>
+        </article>
+        <article class="project-card project-2">
+          <div class="project-tag">Web App</div>
+          <h3>Portfolio Showcase</h3>
+          <p>A polished one-page portfolio experience with interactive sections and custom animations.</p>
+          <div class="project-meta">
+            <span>HTML/CSS</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+        <article class="project-card project-3">
+          <div class="project-tag">Data</div>
+          <h3>Visualization Dashboard</h3>
+          <p>A dashboard presenting complex data with clean visuals and a user-first interface.</p>
+          <div class="project-meta">
+            <span>Python</span>
+            <span>Flask</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section resume" id="resume">
+      <div class="section-intro">
+        <p class="eyebrow">Resume</p>
+        <h2>Upload your resume</h2>
+      </div>
+      <div class="resume-card">
+        <p>Add your full resume here so employers and reviewers can access it from your portfolio instantly. Supported formats: PDF, DOCX, TXT.</p>
+        <div class="upload-area">
+          <label class="upload-label" for="resume-upload">
+            <input id="resume-upload" type="file" accept=".pdf,.docx,.txt" />
+            <span>Choose file</span>
+          </label>
+          <div class="file-info" id="file-info">No file selected yet.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-intro">
+        <p class="eyebrow">Connect</p>
+        <h2>Lets talk about your next project</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Get in touch</h3>
+          <p>Ready to collaborate? Send your message and let's make a modern portfolio experience together.</p>
+          <div class="contact-meta">
+            <div><strong>Email</strong><span>TavyonFoster11@gmail.com</span></div>
+            <div><strong>GitHub</strong><span><a href="https://github.com/TavyonFoster11" target="_blank" rel="noreferrer">github.com/TavyonFoster11</a></span></div>
+          </div>
+        </div>
+        <form class="contact-form" action="mailto:TavyonFoster11@gmail.com" method="post" encType="text/plain">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Message
+            <textarea rows="5" placeholder="Tell me about your goals"></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with HTML, CSS, and JavaScript • Designed for Information Technology majors and ambitious portfolios.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

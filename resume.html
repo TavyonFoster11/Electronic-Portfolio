@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Tavyon Foster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">IT</span>
+      <div>
+        <p>Information Technology Major</p>
+        <strong>Tavyon Foster</strong>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+      <a class="button button-outline" id="github-link" href="https://github.com/TavyonFoster11" target="_blank" rel="noreferrer">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section resume" id="resume">
+      <div class="section-intro">
+        <p class="eyebrow">Resume</p>
+        <h2>Upload your resume</h2>
+      </div>
+      <div class="resume-card">
+        <p>Add your full resume here so employers and reviewers can access it from your portfolio instantly. Supported formats: PDF, DOCX, TXT.</p>
+        <div class="upload-area">
+          <label class="upload-label" for="resume-upload">
+            <input id="resume-upload" type="file" accept=".pdf,.docx,.txt" />
+            <span>Choose file</span>
+          </label>
+          <div class="file-info" id="file-info">No file selected yet.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with HTML, CSS, and JavaScript • Designed for Information Technology portfolios.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
